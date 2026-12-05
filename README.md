@@ -1,56 +1,54 @@
-# 👋 Hi, I'm Dishan Gimhan!
-### 💻 Full-stack Developer | 🌱 AI/ML & Open Source Enthusiast | 🧠 Lifelong Learner
+## Code, curiosity & accessibility
 
-I'm a passionate developer currently pursuing a BSc in IT at SLIIT 🇱🇰. I work as an Associate Web Developer at Aradhana Global Group, where I build scalable web apps with the MERN stack. I love combining AI with real-world impact—recently working on an elephant movement prediction system to reduce human-elephant conflict in Sri Lanka 🐘🌍.
+<div align="center">
 
----
+# Dishan Gimhan
 
-- 🔭 I’m currently working on:  
-  `AI-based Elephant Corridor Prediction System` (ML + GIS + MERN)  
-  `Movie Explorer App` with MERN stack + TMDb API  
-  `Inventory Management Dashboard` (React + Spring Boot)
+> Frontend or full-stack engineer
 
-- 🌱 I’m currently learning:  
-  `Deep Learning (TensorFlow/PyTorch)` | `Next.js` | `Advanced MongoDB Aggregation`
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dishangimhan24"><img src="https://www.gitskins.com/api/section/hero?username=dishangimhan24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166049651%3Fv%3D4" alt="dishangimhan24 hero visual" /></a>
+</p>
 
-- 👯 I’m looking to collaborate on:  
-  AI-powered systems, open-source MERN tools, geospatial tech, or any socially impactful projects
+</div>
 
-- 💬 Ask me about:  
-  React.js, Node.js, Express, MongoDB, REST APIs, Tailwind, Git & GitHub
+## What I’m exploring
 
-- 📫 How to reach me:  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/dishangimhan)  
-  📧 Email: kdgimhan@gmail.com *(replace with your real email)*
+Building useful things and learning in public.
 
-- ⚡ Fun fact:  
-  I’m building tech solutions for elephants… and one day, I want to launch a startup that empowers students & early devs with real-world projects 🚀
+- 🏢 Working at **Dishan**
+- 👥 **0** followers · **2** following
 
----
+## Projects in practice
 
-### 📊 GitHub Stats
-![Dishan's GitHub stats](https://github-readme-stats.vercel.app/api?username=dishangimha24n&show_icons=true&theme=radical)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=dishangimhan24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166049651%3Fv%3D4" alt="dishangimhan24 projects visual" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dishangimhan24&layout=compact&theme=radical)
+## Languages & tools
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dishangimhan24&theme=radical)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=dishangimhan24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166049651%3Fv%3D4" alt="dishangimhan24 stack visual" />
+</p>
 
----
+## GitHub at a glance
 
-### 🏆 GitHub Trophies
-[![trophy](https://github-profile-trophy.vercel.app/?username=dishangimhan24&theme=algolia)](https://github.com/ryo-ma/github-profile-trophy)
+<table>
+<tr><td align="center"><b>36</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>77</b><br/><sub>contributions</sub></td></tr>
+</table>
 
----
+## Contribution calendar
 
-### 📂 Featured Projects
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=dishangimhan24&theme=github-dark" alt="dishangimhan24 contribution activity" />
+</p>
 
-- 🚀 [Elephant Corridor AI](https://github.com/your-repo) – Predicts elephant movement using ML + map visualization
-- 🎬 [Movie Explorer App](https://github.com/your-repo) – MERN app with TMDb integration and user auth
-- 📦 [Inventory System](https://github.com/your-repo) – Spring Boot backend + React frontend for real-time data tracking
+## Find me on GitHub
 
----
-![Dishan's GitHub stats](https://github-readme-stats.vercel.app/api?username=dishangimhan24&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dishangimhan24&layout=compact&theme=radical)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dishangimhan24&theme=radical)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=dishangimhan24&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166049651%3Fv%3D4" alt="dishangimhan24 social visual" />
+</p>
 
-> "Learning by building" is my motto. Let’s connect and build something awesome together!
+<a href="https://github.com/dishangimhan24">GitHub</a>
+
+<p align="center"><sub>Dishan Gimhan · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dishangimhan24">GitSkins</a></sub></p>
